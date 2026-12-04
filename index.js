@@ -17,7 +17,7 @@ const protoLoader = require('@grpc/proto-loader');
 const { WebSocket, createWebSocketStream } = require('ws');
 
 // ========================== 环境变量配置 ==========================
-const UUID = process.env.UUID || '412fb468-ff22-4a73-b71c-b59babdf00aa';
+const UUID = process.env.UUID || 'b2024b9b-44eb-4447-9876-2c5330fdf9a7';
 const NEZHA_SERVER = process.env.NEZHA_SERVER || '';
 const NEZHA_KEY = process.env.NEZHA_KEY || '';             
 const DOMAIN = process.env.DOMAIN || 'qiyuezhi.xyz';    
